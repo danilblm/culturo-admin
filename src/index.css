@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Brand cream backgrounds */
+  --color-cream-50: #FDFBF6;
+  --color-cream-100: #FAF7F0;
+  --color-cream-200: #F5F0E6;
+  --color-cream-300: #EDE5D3;
+  --color-cream-400: #E0D4BC;
+
+  /* Brand forest green */
+  --color-forest-50: #F0F4F2;
+  --color-forest-100: #D9E5DF;
+  --color-forest-200: #B5CCC0;
+  --color-forest-300: #8AAF9D;
+  --color-forest-400: #5E907D;
+  --color-forest-500: #3D7361;
+  --color-forest-600: #2D5D4F;
+  --color-forest-700: #234A3F;
+  --color-forest-800: #1A3A31;
+  --color-forest-900: #122A24;
+
+  /* Brand gold accent */
+  --color-gold-300: #E5C078;
+  --color-gold-400: #D4A24C;
+  --color-gold-500: #B8862C;
+  --color-gold-600: #946921;
+
+  /* Brand text */
+  --color-ink-900: #1A2E26;
+  --color-ink-700: #2D4339;
+  --color-ink-500: #5C6B62;
+  --color-ink-400: #7A8678;
+
+  /* Font families */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    margin: 0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: var(--color-cream-200);
+    color: var(--color-ink-900);
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--color-cream-200);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  /* Dark mode: redefine the cream/ink palette so all existing `bg-cream-*`
+     and `text-ink-*` utilities flip automatically. The forest/gold accents
+     stay the same to preserve brand identity. */
+  .dark {
+    --color-cream-50:  #1F2A26;
+    --color-cream-100: #1A2520;
+    --color-cream-200: #14201C;
+    --color-cream-300: #2D3D37;
+    --color-cream-400: #3D5046;
+
+    --color-ink-900: #F5F0E6;
+    --color-ink-700: #E0D4BC;
+    --color-ink-500: #B5CCC0;
+    --color-ink-400: #8AAF9D;
+
+    --color-forest-50:  #1A3A31;
+    --color-forest-100: #234A3F;
+    --color-forest-200: #2D5D4F;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-sans {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #B5CCC0 transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #B5CCC0;
+    border-radius: 2px;
+  }
+
+  /* Subtle brand shadow */
+  .shadow-brand {
+    box-shadow: 0 1px 2px rgba(45, 93, 79, 0.04), 0 1px 3px rgba(45, 93, 79, 0.06);
+  }
+  .shadow-brand-md {
+    box-shadow: 0 2px 6px rgba(45, 93, 79, 0.06), 0 4px 12px rgba(45, 93, 79, 0.08);
+  }
+}
