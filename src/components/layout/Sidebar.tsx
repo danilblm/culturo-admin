@@ -10,13 +10,13 @@ import { cn } from '@/utils/cn'
 import Logo from '@/components/Logo'
 
 const navItems = [
-  { to: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
+  { to: '/dashboard', icon: LayoutDashboard, label: 'Tableau de bord' },
   { to: '/users', icon: Users, label: 'Utilisateurs' },
   { to: '/categories', icon: BookOpen, label: 'Catégories' },
   { to: '/quizzes', icon: Zap, label: 'Quiz' },
   { to: '/countries', icon: Globe, label: 'Pays' },
   { to: '/progression', icon: Trophy, label: 'Rangs' },
-  { to: '/leaderboard', icon: Crown, label: 'Hall of Fame' },
+  { to: '/leaderboard', icon: Crown, label: 'Palmarès' },
   { to: '/settings', icon: Settings, label: 'Paramètres' },
 ]
 
@@ -55,7 +55,7 @@ export default function Sidebar() {
               className="overflow-hidden"
             >
               <p className="font-serif text-xl font-semibold text-forest-700 leading-none">Culturo</p>
-              <p className="text-[10px] text-ink-500 uppercase tracking-[0.15em] mt-1">Admin Panel</p>
+              <p className="text-[10px] text-ink-500 uppercase tracking-[0.15em] mt-1">Panneau admin</p>
             </motion.div>
           )}
         </AnimatePresence>

@@ -14,8 +14,8 @@ import Input from '@/components/ui/Input'
 import LogoComponent from '@/components/Logo'
 
 const schema = z.object({
-  email: z.string().email('Invalid email address'),
-  password: z.string().min(1, 'Password is required'),
+  email: z.string().email('Adresse e-mail invalide'),
+  password: z.string().min(1, 'Mot de passe requis'),
 })
 
 type FormData = z.infer<typeof schema>

@@ -156,7 +156,7 @@ export default function LeaderboardPage() {
             <Card>
               <div className="px-6 py-4 border-b border-cream-300 flex items-center gap-2">
                 <TrendingUp size={16} className="text-forest-600" />
-                <h2 className="font-serif text-lg font-semibold text-ink-900">Top Classement Online</h2>
+                <h2 className="font-serif text-lg font-semibold text-ink-900">Top Classement en ligne</h2>
                 <span className="text-[10px] text-ink-400 uppercase tracking-wider ml-auto">10 premiers</span>
               </div>
               {!topByRank.length ? (

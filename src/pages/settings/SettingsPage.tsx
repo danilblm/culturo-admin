@@ -98,7 +98,7 @@ export default function SettingsPage() {
           {!editing ? (
             <div className="grid grid-cols-2 gap-4">
               {[
-                { label: 'Username', value: user?.username ?? '—' },
+                { label: "Nom d'utilisateur", value: user?.username ?? '—' },
                 { label: 'Email', value: user?.email ?? '—' },
                 { label: 'Rôle', value: <Badge variant="success">{user?.userType ?? 'admin'}</Badge> },
                 { label: 'Date de naissance', value: user?.dateOfBirth ? formatDate(user.dateOfBirth) : '—' },
@@ -113,8 +113,8 @@ export default function SettingsPage() {
           ) : (
             <form onSubmit={handleSubmit((d) => updateMutation.mutate(d))} className="space-y-4">
               <Input
-                label="Username"
-                placeholder="Ex: admin_user"
+                label="Nom d'utilisateur"
+                placeholder="Ex : admin_user"
                 error={errors.username?.message}
                 {...register('username')}
               />
@@ -152,7 +152,7 @@ export default function SettingsPage() {
           </div>
           <div className="space-y-1">
             {[
-              { label: 'Authentification JWT', status: 'Active' },
+              { label: 'Authentification JWT', status: 'Activée' },
               { label: 'Contrôle d\'accès par rôle', status: 'Activé' },
               { label: 'Dashboard admin uniquement', status: 'Protégé' },
             ].map(item => (
@@ -176,8 +176,8 @@ export default function SettingsPage() {
             </div>
           </div>
           <div className="bg-forest-900 rounded-lg p-3 font-mono text-xs text-cream-200 break-all">
-            <p>Base URL : <span className="text-gold-300">{import.meta.env.VITE_API_URL || 'http://localhost:3000/api'}</span></p>
-            <p className="mt-1">Auth : <span className="text-forest-200">Bearer Token (JWT)</span></p>
+            <p>URL de base : <span className="text-gold-300">{import.meta.env.VITE_API_URL || 'http://localhost:3000/api'}</span></p>
+            <p className="mt-1">Authentification : <span className="text-forest-200">Bearer Token (JWT)</span></p>
           </div>
           <p className="text-xs text-ink-500 mt-3">
             Configurez <code className="bg-cream-200 text-forest-700 px-1.5 py-0.5 rounded font-mono">VITE_API_URL</code> dans le fichier <code className="bg-cream-200 text-forest-700 px-1.5 py-0.5 rounded font-mono">.env</code>.

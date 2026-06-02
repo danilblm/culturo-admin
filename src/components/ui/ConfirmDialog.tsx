@@ -19,7 +19,7 @@ export default function ConfirmDialog({
   title,
   description,
   loading,
-  confirmLabel = 'Delete',
+  confirmLabel = 'Supprimer',
 }: ConfirmDialogProps) {
   return (
     <Modal isOpen={isOpen} onClose={onClose} size="sm">
@@ -33,7 +33,7 @@ export default function ConfirmDialog({
         </div>
         <div className="flex gap-3 w-full">
           <Button variant="secondary" className="flex-1" onClick={onClose} disabled={loading}>
-            Cancel
+            Annuler
           </Button>
           <Button variant="danger" className="flex-1 bg-red-600 hover:bg-red-700 text-cream-50 border-red-700" onClick={onConfirm} loading={loading}>
             {confirmLabel}

@@ -432,7 +432,7 @@ export default function QuizzesPage() {
             </div>
             {totalPages > 1 && (
               <div className="flex items-center justify-between px-6 py-4 border-t border-cream-300">
-                <p className="text-xs text-ink-500">Page {page} of {totalPages} · {total} quizzes</p>
+                <p className="text-xs text-ink-500">Page {page} sur {totalPages} · {total} quiz</p>
                 <div className="flex gap-2">
                   <Button size="sm" variant="secondary" onClick={() => setPage(p => p - 1)} disabled={page === 1}><ChevronLeft size={14} /></Button>
                   <Button size="sm" variant="secondary" onClick={() => setPage(p => p + 1)} disabled={page === totalPages}><ChevronRight size={14} /></Button>
@@ -444,26 +444,26 @@ export default function QuizzesPage() {
       </Card>
 
       {/* Form modal */}
-      <Modal isOpen={isFormOpen} onClose={closeForm} title={editTarget ? 'Edit Quiz' : 'New Quiz'} size="lg">
+      <Modal isOpen={isFormOpen} onClose={closeForm} title={editTarget ? 'Modifier le quiz' : 'Nouveau quiz'} size="lg">
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4 max-h-[70vh] overflow-y-auto pr-1">
           <div>
             <label className="text-sm font-medium text-ink-700 block mb-1.5">Question</label>
             <textarea
               {...register('question')}
               rows={3}
-              placeholder="Enter your quiz question..."
+              placeholder="Saisissez votre question…"
               className="w-full bg-cream-50 border border-cream-400 text-ink-900 rounded-lg px-3 py-2 text-sm placeholder:text-ink-400 focus:outline-none focus:ring-2 focus:ring-forest-500/30 focus:border-forest-500/40 resize-none transition-all"
             />
             {errors.question && <p className="text-xs text-red-600 mt-1">{errors.question.message}</p>}
           </div>
 
-          <Input label="Correct Answer" placeholder="The correct answer" error={errors.answer?.message} {...register('answer')} />
+          <Input label="Réponse correcte" placeholder="La bonne réponse" error={errors.answer?.message} {...register('answer')} />
 
           <div>
             <div className="flex items-center justify-between mb-2">
-              <label className="text-sm font-medium text-ink-700">Suggested Answers (multiple choice options)</label>
+              <label className="text-sm font-medium text-ink-700">Propositions de réponse (choix multiple)</label>
               <Button type="button" size="sm" variant="ghost" onClick={() => append({ value: '' })}>
-                <Plus size={13} /> Add
+                <Plus size={13} /> Ajouter
               </Button>
             </div>
             <div className="space-y-2">
@@ -496,8 +496,8 @@ export default function QuizzesPage() {
           />
 
           <div className="flex gap-3 pt-2">
-            <Button type="button" variant="secondary" className="flex-1" onClick={closeForm}>Cancel</Button>
-            <Button type="submit" className="flex-1" loading={isPending}>{editTarget ? 'Update' : 'Create'}</Button>
+            <Button type="button" variant="secondary" className="flex-1" onClick={closeForm}>Annuler</Button>
+            <Button type="submit" className="flex-1" loading={isPending}>{editTarget ? 'Mettre à jour' : 'Créer'}</Button>
           </div>
         </form>
       </Modal>

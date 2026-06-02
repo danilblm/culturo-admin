@@ -15,7 +15,7 @@ const PAGE_META: Record<string, { title: string; subtitle?: string }> = {
   '/quizzes':     { title: 'Quiz', subtitle: 'Gérer les questions de quiz' },
   '/countries':   { title: 'Pays & Continents', subtitle: 'Gérer les pays et la géographie' },
   '/progression': { title: 'Classement', subtitle: 'Rangs des joueurs et seuils de score' },
-  '/leaderboard': { title: 'Hall of Fame', subtitle: 'Les meilleurs joueurs Culturo' },
+  '/leaderboard': { title: 'Palmarès', subtitle: 'Les meilleurs joueurs Culturo' },
   '/settings':    { title: 'Paramètres', subtitle: 'Configuration de la plateforme & infos admin' },
 }
 

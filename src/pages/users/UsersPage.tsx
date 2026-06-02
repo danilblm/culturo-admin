@@ -104,7 +104,7 @@ export default function UsersPage() {
       })),
       [
         { key: 'id', label: 'ID' },
-        { key: 'username', label: 'Username' },
+        { key: 'username', label: "Nom d'utilisateur" },
         { key: 'email', label: 'Email' },
         { key: 'role', label: 'Rôle' },
         { key: 'level', label: 'Niveau' },
@@ -299,7 +299,7 @@ export default function UsersPage() {
               </div>
               <div className="bg-cream-200/50 rounded-xl p-4 border border-cream-300">
                 <div className="flex items-center gap-2 text-ink-500 text-xs uppercase tracking-wider mb-2">
-                  <Award size={13} className="text-forest-600" /> Rang online
+                  <Award size={13} className="text-forest-600" /> Rang en ligne
                 </div>
                 <p className="font-serif text-xl font-semibold text-ink-900 leading-none truncate">
                   {details.rankOnline?.[0]?.rank?.name ?? '—'}

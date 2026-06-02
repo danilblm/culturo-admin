@@ -74,13 +74,13 @@ interface SearchItem {
 }
 
 const SEARCH_ITEMS: SearchItem[] = [
-  { label: 'Dashboard', path: '/dashboard', icon: <LayoutDashboard size={15} />, keywords: 'dashboard tableau accueil home stats' },
+  { label: 'Tableau de bord', path: '/dashboard', icon: <LayoutDashboard size={15} />, keywords: 'dashboard tableau accueil home stats' },
   { label: 'Utilisateurs', path: '/users', icon: <Users size={15} />, keywords: 'users utilisateurs comptes membres' },
   { label: 'Catégories', path: '/categories', icon: <BookOpen size={15} />, keywords: 'categories thèmes thematiques' },
   { label: 'Quiz', path: '/quizzes', icon: <Zap size={15} />, keywords: 'quiz questions questionnaire' },
   { label: 'Pays', path: '/countries', icon: <Globe size={15} />, keywords: 'pays countries continent continents géographie' },
   { label: 'Rangs', path: '/progression', icon: <Trophy size={15} />, keywords: 'rangs ranks progression paliers tiers' },
-  { label: 'Hall of Fame', path: '/leaderboard', icon: <Crown size={15} />, keywords: 'hall of fame leaderboard classement podium top joueurs' },
+  { label: 'Palmarès', path: '/leaderboard', icon: <Crown size={15} />, keywords: 'hall of fame leaderboard classement podium top joueurs palmares' },
   { label: 'Paramètres', path: '/settings', icon: <Settings size={15} />, keywords: 'paramètres settings réglages config compte profil' },
 ]
 

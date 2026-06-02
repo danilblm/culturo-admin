@@ -19,13 +19,13 @@ export default function UnauthorizedPage() {
           <ShieldX size={32} className="text-red-600" />
         </div>
         <div>
-          <h1 className="font-serif text-2xl font-semibold text-ink-900 mb-1">Access Denied</h1>
+          <h1 className="font-serif text-2xl font-semibold text-ink-900 mb-1">Accès refusé</h1>
           <p className="text-sm text-ink-500 max-w-xs">
-            You don't have admin privileges to access this dashboard.
+            Vous n'avez pas les privilèges administrateur pour accéder à ce tableau de bord.
           </p>
         </div>
         <Button variant="danger" onClick={handleLogout}>
-          Return to Login
+          Retour à la connexion
         </Button>
       </div>
     </div>
