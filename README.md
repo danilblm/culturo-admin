@@ -14,6 +14,24 @@ A single-page admin application built with **React 19 + TypeScript + Vite**, sty
 
 ---
 
+## 📸 Screenshots
+
+### Dashboard
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+| Users | Categories |
+| --- | --- |
+| ![Users](docs/screenshots/users.png) | ![Categories](docs/screenshots/categories.png) |
+| **Quizzes** | **Countries & Continents** |
+| ![Quizzes](docs/screenshots/quizzes.png) | ![Countries](docs/screenshots/countries.png) |
+| **Ranking** | **Hall of Fame** |
+| ![Ranking](docs/screenshots/ranks.png) | ![Hall of Fame](docs/screenshots/leaderboard.png) |
+| **Settings** | **Sign in** |
+| ![Settings](docs/screenshots/settings.png) | ![Login](docs/screenshots/login.png) |
+
+---
+
 ## ✨ Features
 
 - **Dashboard** — global platform stats (users, quizzes, categories, countries) with live data and lazy-loaded charts (continent distribution donut + top categories bar chart via Recharts).
